@@ -1,0 +1,4 @@
+{"event":"start","tool":"create_ticket","key":"demo-8","attempt":"a"}
+{"event":"abort","attempt":"a"}
+{"event":"start","tool":"create_ticket","key":"demo-8","attempt":"b"}
+{"event":"commit","attempt":"b"}
